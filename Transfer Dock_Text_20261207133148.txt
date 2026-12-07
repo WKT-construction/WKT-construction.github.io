@@ -1,1 +1,0 @@
-content://com.whatsapp.provider.media/item/bc2b8aef-948f-492c-b587-7a8add0cbbd6
